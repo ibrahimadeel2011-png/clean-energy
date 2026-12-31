@@ -1,0 +1,10 @@
+{
+  "name": "AI Trading Intelligence",
+  "short_name": "AI Trading",
+  "description": "Private 24/7 autonomous AI trading terminal with Alpaca execution and 8 live news feeds.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090C10",
+  "theme_color": "#090C10",
+  "orientation": "any"
+}
